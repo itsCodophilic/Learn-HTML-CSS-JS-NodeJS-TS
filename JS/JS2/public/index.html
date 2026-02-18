@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Click Event Example</title>
+</head>
+<body>
+    <button id="myButton">Click Me</button>
+    <p id="message"></p>
+    <form id="myForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name">
+        <button type="submit">Submit</button>
+      </form>
+      
+      <div id="parent">
+        <button id="child">Click Me</button>
+      </div>
+      <ul id="itemList">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+    <script>
+
+
+        // Default Bubbling Phase
+        // Adding event listeners to both parent and child elements
+        document.getElementById("parent").addEventListener("click", function() {
+        console.log("Parent Div Clicked - Bubbling Phase");
+        });
+
+        const childElement=document.getElementById("child")
+        childElement.addEventListener("click", function() {
+        event.stopPropagation();
+        event.stopImmediatePropagation();
+        console.log(this)
+        console.log("Button Clicked");
+        });
+
+        childElement.addEventListener("click", function() {
+        console.log("Button Clicked-1");
+        });
+
+        const form = document.getElementById("myForm");
+
+        form.addEventListener("submit", function(event) {
+        event.preventDefault(); // Prevents the form from submitting
+        console.log("Form submission prevented! and performing validation or operation on form before submitting");
+        });
+
+        const btnClick = function(){
+            alert("Button was clicked");
+        }
+        const btn=document.getElementById("myButton")
+        btn.addEventListener("click",btnClick);
+
+        setTimeout(()=>{
+            btn.removeEventListener("click",btnClick);
+        },2000) //after 2 seconds btn click handler is removed
+
+    //Calling Event handler on all the list items
+    const listitems=document.querySelectorAll("li");
+    listitems.forEach(i=>{
+        i.addEventListener("click",event=>{
+            console.log(event.target.textContent);
+        })
+    });
+
+    // Select the parent element (the <ul>)
+    const itemList = document.getElementById("itemList");
+
+    // Add one event listener to the <ul>
+    itemList.addEventListener("click", function(event) {
+      // Check if the clicked element is an <li>
+      if (event.target && event.target.nodeName === "LI") {
+        console.log("You clicked:", event.target.textContent);
+      }
+    });
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.7.7/axios.min.js" integrity="sha512-DdX/YwF5e41Ok+AI81HI8f5/5UsoxCVT9GKYZRIzpLxb8Twz4ZwPPX+jQMwMhNQ9b5+zDEefc+dcvQoPWGNZ3g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="/JS/JS2/assets/scripts/finalBundle.js" defer></script>
+
+<!-- <script src="A.js" defer></script> -->
+  </body>
+</html>
