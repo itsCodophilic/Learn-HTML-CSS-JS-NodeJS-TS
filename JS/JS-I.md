@@ -1058,7 +1058,7 @@ console.log(liveNodeList) //NodeList(4) [li.list-item, li.list-item, li.list-it
 
 #### Arrays
 
-- Earlier we have learned about basics of [array](https://github.com/codophilic/Learn-HTML-CSS-JS/blob/main/JS/BasicsOfJS.md#array)
+- Earlier we have learned about basics of [array](https://github.com/itsCodophilic/Learn-HTML-CSS-JS-NodeJS-TS/blob/main/JS/BasicsOfJS.md#array)
 - Lets look at some other methods commonly used and different ways in which we can create an array
 - Different ways to create an array
 

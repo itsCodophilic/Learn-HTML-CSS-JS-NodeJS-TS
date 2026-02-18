@@ -50,7 +50,7 @@
 </body>
 </html>
 ```
-- Click [here](https://htmlpreview.github.io/?https://github.com/codophilic/Learn-HTML-And-CSS/blob/main/HTML/simple.html) to preview this sample html content.
+- Click [here](https://htmlpreview.github.io/?https://github.com/itsCodophilic/Learn-HTML-CSS-JS-NodeJS-TS/blob/main/HTML/simple.html) to preview this sample html content.
 
 ## How HTML Works with Other Technologies
 - While HTML is used for structure, it often works in combination with other technologies.
@@ -734,4 +734,4 @@ Play Youtube Video
 
 
 
-- Lets learn about [CSS](https://github.com/codophilic/Learn-HTML-CSS-JS/blob/main/CSS/Theory.md)
+- Lets learn about [CSS](https://github.com/itsCodophilic/Learn-HTML-CSS-JS-NodeJS-TS/blob/main/CSS/Theory.md)

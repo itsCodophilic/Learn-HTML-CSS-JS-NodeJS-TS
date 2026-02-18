@@ -8,7 +8,7 @@
 
 <br>
 
-- Learn about [HTML](https://github.com/codophilic/Learn-HTML-CSS-JS/blob/main/HTML/Theory.md)
+- Learn about [HTML](https://github.com/itsCodophilic/Learn-HTML-CSS-JS-NodeJS-TS/blob/main/HTML/Theory.md)
 
 <br>
 <br>
